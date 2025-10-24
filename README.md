@@ -28,7 +28,7 @@ A comprehensive web application designed to streamline hospital operations, incl
 ## 📦 Installation
 
 1. **Clone the repository:**
-git clone https://github.com/siddhivdash/HOSPITAL-MANAGEMENT-SYSTEM.git
+git clone https://github.com/Yug9017/HOSPITAL-MANAGEMENT-SYSTEM.git
 cd HOSPITAL-MANAGEMENT-SYSTEM
 
 
@@ -76,3 +76,4 @@ For any queries or feedback, please contact:
 ---
 
 **Star** ⭐ this repository to support the project!
+
